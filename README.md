@@ -1,8 +1,4 @@
-### Hi, I'm Elias
-
-I build software with AI coding agents, mostly Claude Code and Codex. I set the direction, bring the domain knowledge and measure whether the result actually works; the agents write most of the code.
-
-Mostly interested in AI agents and the tooling that lets developers build and run them.
+I'm Elias, based in Munich. I build things with Claude Code and like projects where you can measure whether they actually work.
 
 ---
 
