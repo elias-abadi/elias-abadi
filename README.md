@@ -1,8 +1,8 @@
-### Hi, I'm Elias 👋
+### Hi, I'm Elias
 
-I study Business Informatics (Digital Management) at Munich University of Applied Sciences. I build software with AI coding agents, mostly Claude Code and Codex. My part is the direction, the domain knowledge and the measurements that check whether the result actually works; the agents write most of the code.
+I build software with AI coding agents, mostly Claude Code and Codex. I set the direction, bring the domain knowledge and measure whether the result actually works; the agents write most of the code.
 
-**Currently:** internship in enterprise AI development, building agent tooling. **Interested in:** AI agents, developer tools, quantitative finance.
+Mostly interested in AI agents, developer tools and quantitative finance.
 
 ---
 
